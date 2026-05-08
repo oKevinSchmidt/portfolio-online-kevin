@@ -1,0 +1,122 @@
+/* RESET (LIMPAR FORMATAÇÕES) */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ESTILOS GERAIS */
+body {
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #423535;
+}
+
+h1 {
+    color: #f76401;
+    font-size: 40px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* HEADER (CABEÇALHO) */
+#header {
+    background-color: #000;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Logo e Menu dentro do Header */
+#logo,
+#menu {
+    padding: 10px;
+}
+
+/* Links do Header */
+#header a:link,
+#header a:visited {
+    color: #f76401;
+    padding: 8px 12px;
+}
+
+#header a:hover {
+    background: darkgreen;
+    color: #f76401;
+    text-decoration: none;
+}
+
+/* Destaque de texto */
+.green {
+    color: rgb(46, 117, 46);
+}
+
+/* CONTEÚDO PRINCIPAL */
+#conteudos {
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/* Área do coteúdo */
+#areaConteudo {
+    width: 660px;
+    margin: 0 auto;
+    float: none;
+}
+
+/* conteúdo individual */
+.caixaconteudo {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #fff;
+    text-align: justify;
+}
+
+/* IMAGENS */
+/* usei para deixar as imagens no tamanho desejado, 
+   foi a alternativa que pensei para realizar*/
+
+.img-form {
+    width: 200px;
+}
+
+.img-form2 {
+    width: 150px;
+}
+
+.img-form3 {
+    width: 200px;   
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+}
+
+a:link,
+a:visited {
+    color: #002fff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* MENU (NAVEGAÇÃO) */
+#menu a {
+    color: #f76401;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+#menu a:hover,
+#menu a.active {
+    background-color: darkgreen;
+    color: #fff;
+    border-radius: 5px;
+}

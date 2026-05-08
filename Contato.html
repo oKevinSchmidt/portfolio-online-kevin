@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Online</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+
+<body>
+
+    <div id="header">
+
+        <div id="logo">
+            <h1>Portfólio <br><span class="green">Kévin Schmidt</span></h1>
+        </div>
+    
+        <div id="menu">
+            <a href="Formacao.html">Formação</a>
+            <a href="SobreMim.html">Sobre mim</a>
+            <a href="Portfolio.html">Portfólio</a>
+            <a href="Contato.html" class="active">Contato</a><!--Deixa marcado como a página que está ativa-->
+        </div>
+
+    </div>
+
+    <div id="conteudos">
+
+        <div id="areaConteudo">
+
+            <!-- abertura -->
+            <div class="caixaconteudo">
+                <h2>Entre em contato comigo</h2><br>
+
+                 <form id="formContato">
+
+        <label>Nome:</label><br>
+        <input type="text" id="nome"><br><br>
+
+        <label>Email:</label><br>
+        <input type="text" id="email"><br><br>
+
+        <label>Mensagem:</label><br>
+        <textarea id="mensagem" rows="5"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+    <br>
+                <!--Links para redes sociais-->
+                <p>Email: kevinpatrick.lermenschmidt@gmail.com</p><br>
+                <a href="https://www.linkedin.com/in/k%C3%A9vin-schmidt12/" target="_blank">
+                    Meu LinkedIn
+                </a>
+                <br><br>
+                <a href="https://github.com/oKevinSchmidt" target="_blank">
+                    Meu GitHub
+                </a>
+            </div>
+            <!-- fechamento --> 
+
+        </div>
+
+       
+
+    </div>
+
+<script>
+    //Formulário
+    
+    // Procura o formulário pelo ID "formContato"
+    // e adiciona um evento quando o usuário clicar em enviar
+    document.getElementById("formContato").addEventListener("submit", function(event){
+
+        // Impede que a página recarregue ao enviar o formulário
+        event.preventDefault();
+
+        // Pega os valores de cada campo: nome, email e mensagem
+        let nome = document.getElementById("nome").value;
+        let email = document.getElementById("email").value;
+        let mensagem = document.getElementById("mensagem").value;
+
+        // Expressão usada para validar o formato do email
+        let padraoEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        // Verifica se tem algum campo vazio
+        if(nome == "" || email == "" || mensagem == ""){
+
+            // Alerta de erro caso nao tenha preenchido todos os campos
+            alert("Preencha todos os campos!");
+
+            return;
+        }
+
+        // Verifica se o email possui formato válido
+        if(!padraoEmail.test(email)){
+
+            // Mensagem de erro caso o email não esteja em um formato válido
+            alert("Digite um e-mail válido!");
+
+            return;
+        }
+
+        // Mensagem de sucesso caso tudo tenha sido preenchido de forma correta
+        alert("Mensagem enviada com sucesso!");
+
+        // Limpa todos os campos do formulário
+        document.getElementById("formContato").reset();
+
+    });
+</script>
+
+</body>
+
+</html>
